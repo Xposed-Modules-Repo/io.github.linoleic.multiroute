@@ -1,2 +1,2 @@
-分应用策略路由（支持主副 Wi-Fi、副卡数据与以太网）、热点上游选择与无线调试辅助。
-Per-app policy routing (primary/secondary Wi-Fi, secondary SIM, Ethernet), hotspot upstream selection, and wireless debugging helper.
+分应用策略路由（主副 Wi-Fi、副卡数据、以太网）、个人热点与 VPN 共享管理及无线调试。
+Per-app policy routing (dual Wi-Fi, dual SIM, Ethernet), hotspot & VPN tethering, wireless ADB.
