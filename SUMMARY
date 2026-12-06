@@ -1,2 +1,2 @@
-分应用策略路由（主副 Wi-Fi、副卡数据、以太网）、个人热点与 VPN 共享管理及无线调试。
-Per-app policy routing (dual Wi-Fi, dual SIM, Ethernet), hotspot & VPN tethering, wireless ADB.
+分应用策略路由（双 Wi-Fi/双卡）、多 VPN 共存与隐藏、热点共享及无线调试管理。
+Per-app policy routing (dual Wi-Fi/SIM), multi-VPN & hiding, hotspot tethering, wireless ADB management.
